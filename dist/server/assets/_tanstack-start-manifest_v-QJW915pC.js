@@ -1,0 +1,4 @@
+const tsrStartManifest = () => ({ routes: { __root__: { filePath: "/Users/rawatji/Downloads/Website Updated Code/sr-global-education-updated/src/routes/__root.tsx", children: ["/", "/products/$productId"], assets: [{ tag: "link", attrs: { rel: "stylesheet", href: "/assets/index-CP7__Om3.css", type: "text/css" } }], preloads: ["/assets/index-BLxj2Qx1.js"] }, "/": { filePath: "/Users/rawatji/Downloads/Website Updated Code/sr-global-education-updated/src/routes/index.tsx", children: void 0, assets: [], preloads: ["/assets/index-DLcfvUT0.js"] }, "/products/$productId": { filePath: "/Users/rawatji/Downloads/Website Updated Code/sr-global-education-updated/src/routes/products/$productId.tsx", children: void 0, assets: [], preloads: ["/assets/_productId-Byl5oV6C.js"] } }, clientEntry: "/assets/index-BLxj2Qx1.js" });
+export {
+  tsrStartManifest
+};

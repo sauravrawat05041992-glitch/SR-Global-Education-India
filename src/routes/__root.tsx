@@ -1,0 +1,48 @@
+import { HeadContent, Scripts, createRootRoute } from '@tanstack/react-router'
+import '../styles.css'
+
+export const Route = createRootRoute({
+  head: () => ({
+    meta: [
+      { charSet: 'utf-8' },
+      { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+      { title: 'SR Global Education — Study MBBS Abroad | Medical Admissions Expert' },
+      { name: 'description', content: 'SR Global Education helps Indian students gain admission to top medical universities in Philippines, Kazakhstan, Uzbekistan, Indonesia & more. Expert guidance for MBBS, Nursing, BDS & allied health courses abroad.' },
+      { name: 'keywords', content: 'MBBS abroad, study medicine abroad, medical university Philippines, MBBS Kazakhstan, Uzbekistan MBBS, Indian students abroad, SR Global Education' },
+      { property: 'og:title', content: 'SR Global Education — Your Gateway to Global Medical Education' },
+      { property: 'og:description', content: 'Trusted admission experts helping 5000+ Indian students pursue medical careers internationally.' },
+      { property: 'og:type', content: 'website' },
+    ],
+    links: [
+      { rel: 'icon', href: '/logo.png' },
+      {
+        rel: 'preconnect',
+        href: 'https://fonts.googleapis.com',
+      },
+      {
+        rel: 'preconnect',
+        href: 'https://fonts.gstatic.com',
+        crossOrigin: 'anonymous',
+      },
+      {
+        rel: 'stylesheet',
+        href: 'https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap',
+      },
+    ],
+  }),
+  shellComponent: RootDocument,
+})
+
+function RootDocument({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en">
+      <head>
+        <HeadContent />
+      </head>
+      <body>
+        {children}
+        <Scripts />
+      </body>
+    </html>
+  )
+}
