@@ -484,7 +484,7 @@ const countries$1 = [
     name: "Kyrgyzstan",
     code: "kg",
     flagCode: "kg",
-    tuition: "$2,500–$4,000/yr",
+    tuition: "$3,500–$4,000/yr",
     duration: "6 Years",
     medium: "English",
     intake: "September",
