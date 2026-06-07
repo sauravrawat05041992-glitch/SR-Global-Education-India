@@ -116,6 +116,7 @@ function Navbar() {
     }
   ) });
 }
+const medicalStudents = "/assets/medical-students-CLI7i6P3.png";
 const stats$1 = [
   { icon: Users, value: "5,000+", label: "Students Placed" },
   { icon: Globe, value: "20+", label: "Countries" },
@@ -233,7 +234,7 @@ function Hero() {
           /* @__PURE__ */ jsx(
             "img",
             {
-              src: "https://images.unsplash.com/photo-1576091160550-2173e7f8ceee?w=700&q=80",
+              src: medicalStudents,
               alt: "Medical students abroad",
               className: "w-full h-[460px] object-cover"
             }

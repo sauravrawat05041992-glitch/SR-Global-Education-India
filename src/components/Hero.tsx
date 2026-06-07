@@ -1,4 +1,5 @@
 import { ArrowRight, Play, Globe, Users, Building2, Award } from 'lucide-react'
+import medicalStudents from '../assets/medical-students.png'
 
 const stats = [
   { icon: Users, value: '5,000+', label: 'Students Placed' },
@@ -131,10 +132,10 @@ export function Hero() {
               {/* Main image card */}
               <div className="relative rounded-3xl overflow-hidden shadow-[0_40px_100px_rgba(0,0,0,0.5)]">
                 <img
-                  src="https://images.unsplash.com/photo-1576091160550-2173e7f8ceee?w=700&q=80"
-                  alt="Medical students abroad"
-                  className="w-full h-[460px] object-cover"
-                />
+  src={medicalStudents}
+  alt="Medical students abroad"
+  className="w-full h-[460px] object-cover"
+/>
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0B1F3A]/60 via-transparent to-transparent" />
 
                 {/* Overlay card */}
