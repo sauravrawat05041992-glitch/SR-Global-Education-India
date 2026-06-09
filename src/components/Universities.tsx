@@ -24,7 +24,7 @@ const universities = [
     recognition: ['WHO', 'NMC', 'WFME'],
     rating: 4.7,
     specialty: 'MBBS, MD',
-    image: 'https://unsplash.com/photos/a-group-of-flags-that-are-on-a-stick-3zST0WnKRlA',
+    image: 'image: '/images/kazakh-national-medical-university.jpg',
   },
   {
     name: 'Tashkent Medical Academy',
