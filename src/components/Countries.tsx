@@ -25,7 +25,7 @@ const countries = [
     intake: 'September',
     universities: 18,
     color: 'from-sky-800 to-sky-600',
-    image: 'https://images.unsplash.com/photo-1485217988980-11786ced9454?w=600&q=80',
+    image: '/images/kazakhstan.jpg',
   },
   {
     name: 'Uzbekistan',
@@ -75,7 +75,7 @@ const countries = [
     intake: 'September',
     universities: 10,
     color: 'from-orange-800 to-orange-600',
-    image: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=600&q=80',
+    image: '/images/georgia.jpg',
   },
   {
     name: 'Kyrgyzstan',
@@ -87,7 +87,7 @@ const countries = [
     intake: 'September',
     universities: 8,
     color: 'from-red-900 to-red-700',
-    image: 'https://images.unsplash.com/photo-1558642891-54be180ea339?w=600&q=80',
+    image: '/images/avicenna.jpg',
   },
   {
     name: 'Nepal',
