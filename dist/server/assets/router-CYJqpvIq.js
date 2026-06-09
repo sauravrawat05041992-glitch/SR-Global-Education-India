@@ -40,7 +40,7 @@ function RootDocument({ children }) {
     ] })
   ] });
 }
-const $$splitComponentImporter = () => import("./index-CwgTOO3L.js");
+const $$splitComponentImporter = () => import("./index-C6talDL1.js");
 const Route = createFileRoute("/")({
   component: lazyRouteComponent($$splitComponentImporter, "component")
 });

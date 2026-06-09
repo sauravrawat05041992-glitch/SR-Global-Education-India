@@ -1628,7 +1628,7 @@ function Testimonials() {
 }
 const faqs = [
   {
-    q: "Is an MBBS from Philippines/Kazakhstan/Uzbekistan valid in India?",
+    q: "Is an MBBS from Philippines/Kazakhstan/Uzbekistan/Kyrgyzstan valid in India?",
     a: "Yes — provided the university is listed in the NMC (National Medical Commission) approved list and you qualify the FMGE (Foreign Medical Graduates Examination) / NEXT exam after returning to India. SR Global only partners with NMC-listed universities, ensuring your degree is fully valid for practice in India."
   },
   {
@@ -1641,7 +1641,7 @@ const faqs = [
   },
   {
     q: "How safe are these countries for Indian students?",
-    a: "Our partner destinations — Philippines, Kazakhstan, Uzbekistan, Georgia, Nepal — all have large, established Indian student communities and are generally very safe for Indian students. We have local ground teams and student welfare officers in each country. We conduct regular safety briefings and maintain 24/7 emergency support lines."
+    a: "Our partner destinations — Philippines, Kazakhstan, Uzbekistan,Kyrgyzstan, Georgia, Nepal — all have large, established Indian student communities and are generally very safe for Indian students. We have local ground teams and student welfare officers in each country. We conduct regular safety briefings and maintain 24/7 emergency support lines."
   },
   {
     q: "What scholarships are available for medical students abroad?",
